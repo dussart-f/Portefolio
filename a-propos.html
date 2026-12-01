@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>À propos - Florian DUSSART</title>
+  <meta name="description" content="Parcours, compétences et projets professionnels de Florian DUSSART, étudiant développeur web." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="dist/output.css" />
+  <script type="module" src="dist/main.js"></script>
+</head>
+<body>
+  <header class="sticky top-0 z-40 border-b border-ink/10 bg-brume/90 backdrop-blur">
+    <nav class="mx-auto flex h-16 max-w-6xl items-center justify-between px-5" aria-label="Navigation principale">
+      <a href="index.html" class="font-display text-lg font-bold">Florian DUSSART</a>
+
+      <button id="menu-toggle" type="button" class="rounded-md p-2 md:hidden" aria-expanded="false" aria-controls="menu" aria-label="Ouvrir le menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16" />
+        </svg>
+      </button>
+
+      <ul id="menu" class="absolute inset-x-0 top-16 hidden flex-col gap-4 border-b border-ink/10 bg-brume p-5 md:static md:flex md:flex-row md:gap-8 md:border-0 md:bg-transparent md:p-0">
+        <li><a data-nav href="index.html" class="underline-offset-8 hover:underline aria-[current=page]:font-bold aria-[current=page]:text-cobalt aria-[current=page]:underline">Accueil</a></li>
+        <li><a data-nav href="a-propos.html" class="underline-offset-8 hover:underline aria-[current=page]:font-bold aria-[current=page]:text-cobalt aria-[current=page]:underline">À propos</a></li>
+        <li><a data-nav href="portfolio.html" class="underline-offset-8 hover:underline aria-[current=page]:font-bold aria-[current=page]:text-cobalt aria-[current=page]:underline">Portfolio</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero-grid text-white">
+      <div class="mx-auto max-w-6xl px-5 py-16 md:py-24">
+        <h1 class="font-display text-4xl font-extrabold tracking-tight md:text-6xl">À propos</h1>
+        <p class="mt-4 max-w-xl text-lg text-white/80">
+          Qui je suis, ce que je sais faire et où je veux aller.
+        </p>
+      </div>
+    </section>
+
+    <div class="mx-auto max-w-6xl space-y-20 px-5 py-16 md:py-24">
+      <!-- Présentation -->
+      <section class="grid gap-10 md:grid-cols-3" aria-labelledby="presentation-titre">
+        <h2 id="presentation-titre" class="font-display text-3xl font-bold">Présentation</h2>
+        <div class="space-y-4 text-lg leading-relaxed text-ink/80 md:col-span-2">
+          <p>
+            Je m'appelle Florian, je suis Étudiant en Master Big Data & Intelligence Artificielle à l'ETNA, je recherche actuellement un contrat de professionnalisation dans le domaine du traitement de données et/ou de l'intelligence artificielle.
+          </p>
+          <p>
+            Ce portfolio est mon terrain d'entraînement : chaque nouveau projet y trouve sa place et reflète ma progression.
+          </p>
+        </div>
+      </section>
+
+      <!-- Compétences -->
+      <section class="grid gap-10 md:grid-cols-3" aria-labelledby="competences-titre">
+        <h2 id="competences-titre" class="font-display text-3xl font-bold">Compétences</h2>
+        <div class="grid gap-6 sm:grid-cols-2 md:col-span-2">
+          <div>
+            <h3 class="font-display text-xl font-bold">Développement</h3>
+            <ul class="mt-3 flex flex-wrap gap-2">
+              <li class="tag">Python</li>
+              <li class="tag">HTML</li>
+              <li class="tag">CSS</li>
+              <li class="tag">Tailwind CSS</li>
+              <li class="tag">TypeScript</li>
+              <li class="tag">PHP</li>
+              <li class="tag">JavaScript</li>
+              <li class="tag">Node.js</li>
+              <li class="tag">React</li>
+              <li class="tag">Angular</li>
+              <li class="tag">Java</li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="font-display text-xl font-bold">Base de données</h3>
+            <ul class="mt-3 flex flex-wrap gap-2">
+              <li class="tag">MySQL</li>
+              <li class="tag">PostgreSQL</li>
+              <li class="tag">MongoDB</li>
+              <li class="tag">ElasticSearch</li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="font-display text-xl font-bold">Outils</h3>
+            <ul class="mt-3 flex flex-wrap gap-2">
+              <li class="tag">VS Code</li>
+              <li class="tag">Power BI</li>
+              <li class="tag">Docker</li>
+              <li class="tag">Apache Tomcat</li>
+              <li class="tag">Git</li>
+              <li class="tag">npm</li>
+              <li class="tag">Microsoft Office</li>
+              <li class="tag">LibreOffice</li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="font-display text-xl font-bold">Clouds </h3>
+            <ul class="mt-3 flex flex-wrap gap-2">
+              <li class="tag">Microsoft Azure</li>
+              <li class="tag">AWS</li>
+            </ul>
+          </div>
+          <div class="sm:col-span-2">
+            <h3 class="font-display text-xl font-bold">Qualités</h3>
+            <ul class="mt-3 flex flex-wrap gap-2">
+              <li class="tag">Rigueur</li>
+              <li class="tag">Curiosité</li>
+              <li class="tag">Pugnacité</li>
+              <li class="tag">Travail en équipe</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Parcours : une vraie chronologie -->
+      <section class="grid gap-10 md:grid-cols-3" aria-labelledby="parcours-titre">
+        <h2 id="parcours-titre" class="font-display text-3xl font-bold">Parcours</h2>
+        <ol class="space-y-8 border-l-2 border-cobalt/30 pl-6 md:col-span-2">
+          <li>
+            <p class="text-sm font-medium text-cobalt">2026 - aujourd'hui</p>
+            <h3 class="font-display text-xl font-bold">Master Intelligence Artificielle & Big Data</h3>
+            <p class="mt-1 text-ink/75">ETNA / IONIS Education Group.</p>
+          </li>
+          <li>
+            <p class="text-sm font-medium text-cobalt">2018 - 2024</p>
+            <h3 class="font-display text-xl font-bold">Développeur Full Stack - Piment Intérim</h3>
+            <p class="mt-1 text-ink/75">Conception et développement d'outils Web</p>
+          </li>
+          <li>
+            <p class="text-sm font-medium text-cobalt">2014 - 2016</p>
+            <h3 class="font-display text-xl font-bold">Développeur web et Java - JLB Informatique</h3>
+            <p class="mt-1 text-ink/75">Conception et réalisation de portail Web</p>
+          </li>
+          <li>
+            <p class="text-sm font-medium text-cobalt">2014 - 2016</p>
+            <h3 class="font-display text-xl font-bold">Maîtrise Administration Système d'information</h3>
+            <p class="mt-1 text-ink/75">Ecole IPSSI / Groupe IP-Formation, Paris</p>
+          </li>
+          <li>
+            <p class="text-sm font-medium text-cobalt">2011 - 2013</p>
+            <h3 class="font-display text-xl font-bold">BTS Services Informatiques aux Organisations</h3>
+            <p class="mt-1 text-ink/75">Lycée Louis Armand, Nogent-sur-Marne</p>
+          </li>
+        </ol>
+      </section>
+
+      <!-- Aspirations -->
+      <section class="grid gap-10 md:grid-cols-3" aria-labelledby="aspirations-titre">
+        <h2 id="aspirations-titre" class="font-display text-3xl font-bold">Aspirations</h2>
+        <div class="space-y-4 text-lg leading-relaxed text-ink/80 md:col-span-2">
+          <p>
+            Je cherche une alternance en Data et/ou IA, où je pourrai apprendre auprès d'une équipe et livrer des projets utiles.
+          </p>
+          <a href="portfolio.html" class="btn bg-cobalt text-white hover:bg-ink">Voir mes projets</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="border-t border-ink/10">
+    <div class="mx-auto flex max-w-6xl flex-col gap-2 px-5 py-8 text-sm text-ink/70 sm:flex-row sm:justify-between">
+      <p>© <span id="year">2026</span> Florian DUSSART</p>
+      <p><a href="mailto:dussar_f@etna-alternance.net" class="underline underline-offset-4">dussar_f@etna-alternance.net</a></p>
+    </div>
+  </footer>
+</body>
+</html>

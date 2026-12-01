@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Florian DUSSART - Étudiant MSc IA & Big Data</title>
+  <meta name="description" content="Portfolio de Florian DUSSART, étudiant développeur web : parcours, compétences et projets." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="dist/output.css" />
+  <script type="module" src="dist/main.js"></script>
+</head>
+<body>
+  <header class="sticky top-0 z-40 border-b border-ink/10 bg-brume/90 backdrop-blur">
+    <nav class="mx-auto flex h-16 max-w-6xl items-center justify-between px-5" aria-label="Navigation principale">
+      <a href="index.html" class="font-display text-lg font-bold">Florian DUSSART</a>
+
+      <button id="menu-toggle" type="button" class="rounded-md p-2 md:hidden" aria-expanded="false" aria-controls="menu" aria-label="Ouvrir le menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16" />
+        </svg>
+      </button>
+
+      <ul id="menu" class="absolute inset-x-0 top-16 hidden flex-col gap-4 border-b border-ink/10 bg-brume p-5 md:static md:flex md:flex-row md:gap-8 md:border-0 md:bg-transparent md:p-0">
+        <li><a data-nav href="index.html" class="underline-offset-8 hover:underline aria-[current=page]:font-bold aria-[current=page]:text-cobalt aria-[current=page]:underline">Accueil</a></li>
+        <li><a data-nav href="a-propos.html" class="underline-offset-8 hover:underline aria-[current=page]:font-bold aria-[current=page]:text-cobalt aria-[current=page]:underline">À propos</a></li>
+        <li><a data-nav href="portfolio.html" class="underline-offset-8 hover:underline aria-[current=page]:font-bold aria-[current=page]:text-cobalt aria-[current=page]:underline">Portfolio</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Introduction visuelle -->
+    <section class="hero-grid text-white">
+      <div class="mx-auto max-w-6xl px-5 py-24 md:py-40">
+        <h1 class="font-display text-5xl font-extrabold tracking-tight sm:text-6xl md:text-8xl">Florian DUSSART</h1>
+        <p class="mt-4 text-xl font-medium text-citron md:text-2xl">Étudiant MSc IA & Big Data</p>
+        <p class="mt-6 max-w-xl text-lg text-white/80 md:text-xl">
+          Je transforme les données en décisions et en modèles d'IA utiles, de l'analyse jusqu'à l'interface qui les rend lisibles.
+        </p>
+        <div class="mt-10 flex flex-wrap gap-4">
+          <a href="portfolio.html" class="btn-primary">Voir mes projets</a>
+          <a href="a-propos.html" class="btn-secondary">Me découvrir</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Aperçus des pages -->
+    <section class="mx-auto max-w-6xl px-5 py-16 md:py-24" aria-labelledby="apercus-titre">
+      <h2 id="apercus-titre" class="font-display text-3xl font-bold md:text-4xl">Explorer le site</h2>
+
+      <div class="mt-10 grid gap-6 md:grid-cols-2">
+        <a href="a-propos.html" class="group flex flex-col rounded-lg border border-ink/15 bg-white p-8 transition-colors hover:border-cobalt">
+          <h3 class="font-display text-2xl font-bold">À propos</h3>
+          <p class="mt-3 flex-1 max-w-md text-ink/75">
+            Mon parcours, mes compétences et ce que je souhaite construire ensuite.
+          </p>
+          <span class="mt-6 font-medium text-cobalt underline underline-offset-4 group-hover:text-ink">Lire mon parcours</span>
+        </a>
+
+        <a href="portfolio.html" class="group flex flex-col rounded-lg border border-ink/15 bg-white p-8 transition-colors hover:border-cobalt">
+          <h3 class="font-display text-2xl font-bold">Portfolio</h3>
+          <p class="mt-3 flex-1 max-w-md text-ink/75">
+            Les projets que j'ai réalisés ou imaginés, à filtrer par technologie.
+          </p>
+          <span class="mt-6 font-medium text-cobalt underline underline-offset-4 group-hover:text-ink">Parcourir les projets</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-ink/10">
+    <div class="mx-auto flex max-w-6xl flex-col gap-2 px-5 py-8 text-sm text-ink/70 sm:flex-row sm:justify-between">
+      <p>© <span id="year">2026</span> Florian DUSSART</p>
+      <p><a href="mailto:dussar_f@etna-alternance.net" class="underline underline-offset-4">dussar_f@etna-alternance.net</a></p>
+    </div>
+  </footer>
+</body>
+</html>
